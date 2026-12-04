@@ -55,6 +55,9 @@ img {
   border-style: black;
   
 }
+.secret {
+  color: blue;
+}
 .profile-image { max-width: 100%;
 }
 a {
