@@ -55,9 +55,24 @@ img {
   border-style: black;
   
 }
-.secret {
+a + .secret {
   color: black;
 }
+a:hover + .secret {
+  color: black;
+  {
+  a:visited + .secret {
+  color: black;
+}
+a:focus + .secret {
+  color: black;
+}
+a:link + .secret {
+  color: black;
+}
+a:active + .secret {
+  color: black;
+
 .profile-image { max-width: 100%;
 }
 a {
